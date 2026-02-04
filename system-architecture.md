@@ -2559,7 +2559,7 @@ Stream file to user
 
 | Date | Version | Changes | Author |
 |------|---------|---------|--------|
-| 2025-10-09 | 1.0 | Initial architecture document | System Architecture Team |
+| 2026-02-04 | 1.0 | Initial architecture document | System Architecture Team |
 
 ---
 
